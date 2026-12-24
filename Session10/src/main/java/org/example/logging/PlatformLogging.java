@@ -1,4 +1,4 @@
-package org.example;
+package org.example.logging;
 
 import java.util.logging.Level;
 import java.util.logging.Logger;
