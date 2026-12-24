@@ -1,40 +1,27 @@
 package org.example;
 
-import java.util.logging.Handler;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
 public class Test {
 
-    private static Logger logger =
-            Logger.getLogger(org.example.Test.class.getName());
+    private static final Logger logger = Logger.getLogger(Test.class.getName());
 
-
-    public static void main(String[] args) {
-        logger.setLevel(Level.FINE);
-
-
-        Logger rootLogger = Logger.getLogger("");
-        for (Handler handler : rootLogger.getHandlers()) {
-            handler.setLevel(Level.FINE);
-        }
-
-
+    static void main() {
+        int id = 101;
         try {
-            /* actions */
-            int id = 5;
-            logger.log(Level.FINE, "Product " + id + " has been selected");
-
-            if(logger.isLoggable(Level.FINER)){
-                logger.log(Level.FINE, "Product " + id + " has been selected");
-            }
-
-            logger.log(Level.FINE, "Product {0} has been selected", id);
-
-        } catch(Exception e){
-            logger.log(Level.SEVERE, "Your message error", e);
+            Integer.parseInt("abc");
+        } catch (NumberFormatException e) {
+            logger.log(Level.SEVERE, "Your error message", e);
         }
-        logger.log(Level.INFO, "Your message style 1");
-        logger.info("Your message style 2");
+        logger.log(Level.INFO, "Your message");
+        logger.info("Your message");
+
+        logger.setLevel(Level.INFO);
+        if (logger.isLoggable(Level.FINE)) {
+            logger.log(Level.FINE, "Product " + id + " has been selected");
+        }
+        logger.log(Level.FINE, "Product {0} has been selected", id);
+        logger.fine(() -> "Product " + id + " has been selected");
     }
 }
