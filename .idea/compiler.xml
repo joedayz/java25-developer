@@ -15,6 +15,7 @@
         <module name="Session05" />
         <module name="ejemplos-concurrencia" />
         <module name="Session10" />
+        <module name="Session11" />
         <module name="Sesion2" />
       </profile>
     </annotationProcessing>

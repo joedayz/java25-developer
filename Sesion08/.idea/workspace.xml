@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="55348be5-fce3-45a1-869c-b3429681374f" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="38" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Record" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;joedayz&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/joedayz/java25-developer.git&quot;,
+    &quot;accountId&quot;: &quot;8ace74dd-f648-466f-b126-a32d5e0f48c1&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000001089426276" />
+      <entry key="S2" value="1.0323072105077489" />
+      <entry key="S5" value="1.253349391086662" />
+      <entry key="S10" value="1.5035570279883956" />
+      <entry key="S30" value="1.9474267722222087" />
+      <entry key="S60" value="3.6376450867750845" />
+      <entry key="M2" value="9.0652128695833" />
+      <entry key="M5" value="21.18486928680242" />
+      <entry key="M10" value="33.33965316225174" />
+      <entry key="M15" value="43.61980588368131" />
+      <entry key="M30" value="74.12478435514537" />
+      <entry key="H1" value="128.37851163972624" />
+      <entry key="H2" value="192.0143464283711" />
+      <entry key="H4" value="243.45535619422762" />
+      <entry key="D1" value="302.08258847274453" />
+      <entry key="W1" value="313.9614020181874" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.868413038053528E-219" />
+      <entry key="S2" value="2.314344733494549E-55" />
+      <entry key="S5" value="1.4233257070462625E-22" />
+      <entry key="S10" value="1.3393347630371248E-11" />
+      <entry key="S30" value="3.540176738864472E-4" />
+      <entry key="S60" value="0.03022196706788844" />
+      <entry key="M2" value="0.3750570702878081" />
+      <entry key="M5" value="2.6419497359473905" />
+      <entry key="M10" value="6.981292508892448" />
+      <entry key="M15" value="11.21974630308992" />
+      <entry key="M30" value="23.14418660573776" />
+      <entry key="H1" value="42.16709041807362" />
+      <entry key="H2" value="63.059383204551864" />
+      <entry key="H4" value="79.41469182480695" />
+      <entry key="D1" value="97.70109598481216" />
+      <entry key="W1" value="101.37118505562881" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.935135424692476E-10" />
+      <entry key="MS500" value="0.014279660009631876" />
+      <entry key="S2" value="0.3776398005180512" />
+      <entry key="S5" value="0.9060986151129644" />
+      <entry key="S10" value="1.3110412435869998" />
+      <entry key="S30" value="1.8744639669640957" />
+      <entry key="S60" value="3.617931713444707" />
+      <entry key="M2" value="9.395015664060551" />
+      <entry key="M5" value="23.784327750158145" />
+      <entry key="M10" value="40.281687818415946" />
+      <entry key="M15" value="54.80216572876368" />
+      <entry key="M30" value="97.2354250004863" />
+      <entry key="H1" value="170.51789938831553" />
+      <entry key="H2" value="255.05413631675881" />
+      <entry key="H4" value="322.8580466561269" />
+      <entry key="D1" value="399.7812776207523" />
+      <entry key="W1" value="415.33223163775" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3J79PV43Lnd6mjUvCAc6ma7Df82" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.CollectSupplierMain.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CollectorsMain.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ConversionCollectorResult.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FlatMappingAndFiltering.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GroupingAndPartitioning.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MainReduce.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NullsMain.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Outer.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SpliteratorMain.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SpliteratorMain2.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.Main">
+    <configuration name="CollectSupplierMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.joedayz.collect.CollectSupplierMain" />
+      <module name="Sesion08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pe.joedayz.collect.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FlatMappingAndFiltering" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.joedayz.streamsapi.FlatMappingAndFiltering" />
+      <module name="Sesion08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pe.joedayz.streamsapi.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.joedayz.gatherers.Main" />
+      <module name="Sesion08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pe.joedayz.gatherers.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpliteratorMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.joedayz.collect.SpliteratorMain" />
+      <module name="Sesion08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pe.joedayz.collect.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpliteratorMain2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pe.joedayz.collect.SpliteratorMain2" />
+      <module name="Sesion08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pe.joedayz.collect.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.SpliteratorMain2" />
+        <item itemvalue="Application.SpliteratorMain" />
+        <item itemvalue="Application.CollectSupplierMain" />
+        <item itemvalue="Application.FlatMappingAndFiltering" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="55348be5-fce3-45a1-869c-b3429681374f" name="Changes" comment="" />
+      <created>1789001217628</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1789001217628</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
